@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./Pago.css";
 
-function Pago({ total, alPagar }) {
+function Pago({ total, correo, alCambiarCorreo, alPagar }) {
     const [numero, setNumero] = useState("");
     const [nombre, setNombre] = useState("");
     const [vencimiento, setVencimiento] = useState("");
@@ -10,19 +10,38 @@ function Pago({ total, alPagar }) {
 
     function enviar(e) {
         e.preventDefault();
-        if (!numero.trim() || !nombre.trim() || !vencimiento.trim() || !cvv.trim()) {
-            setError("Completa todos los campos para continuar.");
+
+        if (
+            !numero.trim() ||
+            !nombre.trim() ||
+            !vencimiento.trim() ||
+            !cvv.trim() ||
+            !/\S+@\S+\.\S+/.test(correo)
+        ) {
+            setError("Completa los datos de tarjeta y escribe un correo válido.");
             return;
         }
+
         setError("");
         alPagar();
     }
 
     return (
         <section className="pago">
-            <h2>Pago con tarjeta</h2>
+            <h2>Datos y pago</h2>
             <p className="pago-aviso">Pago simulado: no se cobra nada.</p>
+
             <form className="pago-formulario" onSubmit={enviar}>
+                <label>
+                    Correo electrónico
+                    <input
+                        type="email"
+                        value={correo}
+                        onChange={(e) => alCambiarCorreo(e.target.value)}
+                        placeholder="tu@correo.com"
+                    />
+                </label>
+
                 <label>
                     Número de tarjeta
                     <input
@@ -32,10 +51,12 @@ function Pago({ total, alPagar }) {
                         onChange={(e) => setNumero(e.target.value)}
                     />
                 </label>
+
                 <label>
                     Nombre en la tarjeta
                     <input value={nombre} onChange={(e) => setNombre(e.target.value)} />
                 </label>
+
                 <div className="pago-doble">
                     <label>
                         Vencimiento
@@ -46,12 +67,20 @@ function Pago({ total, alPagar }) {
                             onChange={(e) => setVencimiento(e.target.value)}
                         />
                     </label>
+
                     <label>
                         CVV
-                        <input value={cvv} maxLength={4} placeholder="123" onChange={(e) => setCvv(e.target.value)} />
+                        <input
+                            value={cvv}
+                            maxLength={4}
+                            placeholder="123"
+                            onChange={(e) => setCvv(e.target.value)}
+                        />
                     </label>
                 </div>
+
                 {error !== "" && <p className="pago-error">{error}</p>}
+
                 <button type="submit" className="pago-boton">
                     Pagar S/ {total.toFixed(2)}
                 </button>
