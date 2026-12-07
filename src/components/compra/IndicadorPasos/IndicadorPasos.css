@@ -1,0 +1,51 @@
+.indicador-pasos {
+    display: flex;
+    gap: 8px;
+    margin: 0 0 20px;
+    padding: 0;
+    list-style: none;
+}
+
+.indicador-paso {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 8px;
+    border-bottom: 3px solid var(--borde);
+    color: var(--texto-suave);
+    font-size: 14px;
+}
+
+.indicador-numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--borde);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.indicador-paso.actual {
+    border-bottom-color: var(--rojo);
+    color: var(--azul-oscuro);
+    font-weight: 700;
+}
+
+.indicador-paso.actual .indicador-numero {
+    background: var(--rojo);
+    color: #ffffff;
+}
+
+.indicador-paso.hecho {
+    border-bottom-color: var(--azul);
+    color: var(--azul);
+}
+
+.indicador-paso.hecho .indicador-numero {
+    background: var(--azul);
+    color: #ffffff;
+}

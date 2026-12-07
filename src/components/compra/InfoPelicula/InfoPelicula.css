@@ -1,0 +1,47 @@
+.info-pelicula h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    line-height: 1.15;
+    color: var(--azul);
+}
+
+.info-pelicula-datos {
+    margin: 0 0 16px;
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+.info-pelicula-trailer {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 999px;
+    background: var(--rojo);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.info-pelicula-afiche {
+    position: relative;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.info-pelicula-afiche img {
+    display: block;
+    width: 100%;
+}
+
+.info-pelicula-estreno {
+    position: absolute;
+    top: 12px;
+    left: 0;
+    padding: 4px 14px;
+    background: var(--rojo);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 0 999px 999px 0;
+}

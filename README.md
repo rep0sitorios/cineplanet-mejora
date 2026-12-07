@@ -1,70 +1,83 @@
-# Getting Started with Create React App
+# Cineplanet Mejora
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Aplicación web de demostración para explorar películas, consultar avances y recorrer un flujo de compra de entradas y productos de dulcería. Está construida con React y Create React App.
 
-## Available Scripts
+## Requisitos
 
-In the project directory, you can run:
+- Node.js y npm instalados.
+- Dependencias instaladas desde la raíz del proyecto:
 
-### `npm start`
+```bash
+npm install
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Desarrollo local
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Inicia el servidor de desarrollo:
 
-### `npm test`
+```bash
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Abre [http://localhost:3000](http://localhost:3000). La aplicación recarga la página cuando se guardan cambios en el código.
 
-### `npm run build`
+## Funciones principales
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Inicio:** cabecera con selección de ciudad y cine, carrusel de películas, cartelera con modal, próximos estrenos con modal, promoción y sección Club Cineplanet.
+- **Compra de entradas:** selección de película, función y formato, entradas, asientos, pago simulado y confirmación.
+- **Dulcería:** selección de productos, resumen del pedido, datos de recojo y confirmación simulada.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+La cartelera, funciones, precios, ubicaciones y productos utilizan datos locales de demostración. La aplicación no está conectada al sistema de reservas, inventario o pagos de Cineplanet. Los enlaces a tráileres abren contenido externo.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Documentación del proyecto
 
-### `npm run eject`
+- [INICIO.md](./INICIO.md): estructura y componentes de la página principal.
+- [COMPRA.md](./COMPRA.md): flujo de compra de entradas y componentes principales.
+- [DULCERIA.md](./DULCERIA.md): catálogo, carrito y confirmación de dulcería.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Organización del código
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```text
+src/
+├── components/
+│   ├── compra/
+│   ├── dulceria/
+│   └── inicio/
+├── data/
+│   ├── cines.js
+│   ├── compra.js
+│   ├── dulceria.js
+│   ├── inicio.js
+│   └── peliculas.js
+├── pages/
+├── App.js
+└── index.js
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+public/
+└── img/     # Pósteres, fondos, imágenes de dulcería e íconos
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Los datos compartidos de películas están en `src/data/peliculas.js`. `src/data/inicio.js` los organiza para la cartelera y el carrusel. Las imágenes locales viven en `public/img/` y se referencian mediante rutas como `/img/Spider-Man.jpg`.
 
-## Learn More
+## Scripts disponibles
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+| Comando | Descripción |
+| --- | --- |
+| `npm start` | Inicia el servidor local de desarrollo. |
+| `npm test` | Ejecuta las pruebas con Jest y React Testing Library en modo interactivo. |
+| `npm run build` | Genera la versión optimizada en `build/`. |
+| `npm run eject` | Expone la configuración interna de Create React App. Es una acción irreversible dentro de este proyecto. |
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Para ejecutar las pruebas una sola vez en modo no interactivo:
 
-### Code Splitting
+```bash
+npm test -- --watchAll=false
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Compilación de producción
 
-### Analyzing the Bundle Size
+```bash
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+El resultado listo para desplegar se genera en `build/`. La configuración de servidor y dominio dependerá del entorno donde se publique el sitio.

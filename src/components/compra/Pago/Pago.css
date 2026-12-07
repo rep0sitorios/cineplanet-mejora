@@ -1,0 +1,50 @@
+.pago-aviso {
+    margin: -8px 0 16px;
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+.pago-formulario {
+    display: grid;
+    gap: 14px;
+    max-width: 420px;
+}
+
+.pago-formulario label {
+    display: grid;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.pago-formulario input {
+    padding: 10px 12px;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    font-size: 15px;
+    color: var(--azul-oscuro);
+}
+
+.pago-doble {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.pago-error {
+    margin: 0;
+    color: var(--rojo);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.pago-boton {
+    padding: 12px;
+    border: none;
+    border-radius: 999px;
+    background: var(--rojo);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}

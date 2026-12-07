@@ -1,0 +1,89 @@
+.pagina-compra {
+    --azul: #7dd3fc;
+    --azul-oscuro: #ffffff;
+    --rojo: #ed1248;
+    --gris: #141f32;
+    --borde: #344566;
+    --texto-suave: #acbad1;
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 32px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    color: var(--azul-oscuro);
+    background: #1e2b42;
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.pagina-compra .info-pelicula,
+.pagina-compra .compra-principal {
+    color: #ffffff;
+}
+
+.pagina-compra .resumen-compra,
+.pagina-compra .confirmacion {
+    background: #141f32;
+    border-color: #344566;
+    color: #ffffff;
+}
+
+.pagina-compra .funcion-campo select,
+.pagina-compra .funcion-cine,
+.pagina-compra .funcion-hora,
+.pagina-compra .funcion-fecha,
+.pagina-compra .asiento,
+.pagina-compra .entradas-control button,
+.pagina-compra .pago-formulario input {
+    background: #141f32;
+    color: #ffffff;
+    border-color: #344566;
+}
+
+.pagina-compra .funcion-cine.activo,
+.pagina-compra .funcion-hora.activo,
+.pagina-compra .funcion-fecha.activo,
+.pagina-compra .asiento.elegido {
+    background: #ed1248;
+    border-color: #ed1248;
+}
+
+.pagina-compra .asientos-pantalla {
+    background: #344566;
+    color: #ffffff;
+}
+
+.pagina-compra .asiento.ocupado {
+    background: #344566;
+    border-color: #344566;
+}
+
+.pagina-compra button,
+.pagina-compra select,
+.pagina-compra input {
+    font-family: inherit;
+}
+
+.pagina-compra button:focus-visible,
+.pagina-compra select:focus-visible,
+.pagina-compra input:focus-visible,
+.pagina-compra a:focus-visible {
+    outline: 3px solid var(--azul);
+    outline-offset: 2px;
+}
+
+.compra-principal {
+    min-width: 0;
+}
+
+.compra-volver {
+    border: none;
+    background: none;
+    padding: 0;
+    margin-bottom: 12px;
+    color: var(--azul);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}

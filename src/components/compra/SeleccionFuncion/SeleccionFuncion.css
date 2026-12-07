@@ -1,0 +1,93 @@
+.seleccion-funcion h2,
+.seleccion-entradas h2,
+.seleccion-asientos h2,
+.pago h2 {
+    margin: 0 0 16px;
+    font-size: 22px;
+    color: var(--azul);
+}
+
+.funcion-campo {
+    display: block;
+    margin-bottom: 20px;
+}
+
+.funcion-ubicacion {
+    display: grid;
+    grid-template-columns: minmax(180px, 320px) minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+}
+
+.funcion-ubicacion>.funcion-campo {
+    min-width: 0;
+}
+
+.funcion-titulo {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.funcion-campo select {
+    width: 100%;
+    max-width: 320px;
+    padding: 10px 12px;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 15px;
+    color: var(--azul-oscuro);
+}
+
+.funcion-cines,
+.funcion-horas,
+.funcion-fechas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.funcion-cine,
+.funcion-hora {
+    padding: 10px 16px;
+    border: 1px solid var(--borde);
+    border-radius: 999px;
+    background: #ffffff;
+    color: var(--azul-oscuro);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.funcion-fecha {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 64px;
+    padding: 8px 10px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    background: #ffffff;
+    color: var(--azul-oscuro);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.funcion-fecha strong {
+    font-size: 18px;
+}
+
+.funcion-cine.activo,
+.funcion-hora.activo,
+.funcion-fecha.activo {
+    border-color: var(--azul);
+    background: var(--azul);
+    color: #ffffff;
+}
+
+.funcion-cine:hover,
+.funcion-hora:hover,
+.funcion-fecha:hover {
+    border-color: var(--azul);
+}

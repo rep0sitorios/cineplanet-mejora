@@ -1,0 +1,64 @@
+.entradas-aviso {
+    margin: -8px 0 16px;
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+.entradas-lista {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.entradas-fila {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--borde);
+}
+
+.entradas-detalle {
+    display: block;
+    font-size: 13px;
+    color: var(--texto-suave);
+}
+
+.entradas-precio {
+    display: block;
+    margin-top: 2px;
+    font-weight: 700;
+    color: var(--azul);
+}
+
+.entradas-control {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.entradas-control button {
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--azul);
+    border-radius: 50%;
+    background: #ffffff;
+    color: var(--azul);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.entradas-control button:disabled {
+    border-color: var(--borde);
+    color: var(--borde);
+    cursor: not-allowed;
+}
+
+.entradas-cantidad {
+    min-width: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+}

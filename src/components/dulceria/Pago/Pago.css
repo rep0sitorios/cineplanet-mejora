@@ -1,0 +1,51 @@
+.dulceria-panel {
+    margin-bottom: 16px;
+    padding: 18px;
+    border: 1px solid #344566;
+    border-radius: 14px;
+    background: #141f32
+}
+
+.dulceria-panel h2 {
+    margin: 0 0 12px;
+    font-size: 18px
+}
+
+.dulceria-panel p {
+    margin: 0;
+    color: #acbad1
+}
+
+.dulceria-campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px
+}
+
+.dulceria-campos label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 13px
+}
+
+.dulceria-campos select,
+.dulceria-campos input {
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #354566;
+    border-radius: 8px
+}
+
+.dulceria-linea {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 7px 0;
+    border-bottom: 1px dashed #354566
+}
+
+.dulceria-linea.total {
+    border: 0;
+    font-size: 18px
+}

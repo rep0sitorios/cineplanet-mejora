@@ -1,0 +1,26 @@
+.dulceria-confirmacion {
+    padding: 48px 20px;
+    border: 1px solid #344566;
+    border-radius: 16px;
+    background: #141f32;
+    text-align: center
+}
+
+.dulceria-confirmacion>div {
+    color: #7dd3fc;
+    font-size: 64px
+}
+
+.dulceria-confirmacion p {
+    color: #acbad1
+}
+
+.dulceria-confirmacion button {
+    margin-top: 16px;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 9px;
+    background: #ed1248;
+    color: white;
+    font-weight: 700
+}

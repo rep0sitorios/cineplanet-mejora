@@ -1,0 +1,81 @@
+.club-seccion {
+    width: 100%;
+    padding: 10px 16px;
+    box-sizing: border-box;
+}
+
+.club-cineplanet {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 30px;
+    background-color: #15244e;
+    border: 1px solid #344b78;
+    border-radius: 18px;
+}
+
+.club-informacion {
+    flex: 1;
+}
+
+.club-etiqueta {
+    color: #7dd3fc;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.club-informacion h2 {
+    color: white;
+    font-size: 26px;
+    margin: 10px 0;
+}
+
+.club-informacion p {
+    color: #acbad1;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.club-beneficios {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.club-beneficio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-align: center;
+}
+
+.club-beneficio img {
+    width: 26px;
+    height: 26px;
+}
+
+.club-beneficio p {
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.btn-club {
+    color: white;
+    background-color: #ed1248;
+    border: none;
+    border-radius: 10px;
+    padding: 16px 35px;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-club:hover {
+    background-color: #c90e3c;
+}

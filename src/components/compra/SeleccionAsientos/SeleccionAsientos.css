@@ -1,0 +1,82 @@
+.asientos-aviso {
+    margin: -8px 0 16px;
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+.asientos-sala {
+    overflow-x: auto;
+    padding-bottom: 8px;
+}
+
+.asientos-pantalla {
+    width: 100%;
+    min-width: 360px;
+    margin-bottom: 16px;
+    padding: 6px;
+    border-radius: 0 0 50% 50%;
+    background: var(--gris);
+    text-align: center;
+    font-size: 12px;
+    color: var(--texto-suave);
+}
+
+.asientos-fila {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    min-width: 360px;
+    margin-bottom: 6px;
+}
+
+.asientos-letra {
+    width: 20px;
+    align-self: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--texto-suave);
+}
+
+.asiento {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: 1px solid var(--azul);
+    border-radius: 6px 6px 3px 3px;
+    background: #ffffff;
+    color: var(--azul);
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.asiento.elegido,
+.asiento-muestra.elegido {
+    border-color: var(--rojo);
+    background: var(--rojo);
+    color: #ffffff;
+}
+
+.asiento.ocupado,
+.asiento-muestra.ocupado {
+    border-color: var(--borde);
+    background: var(--borde);
+    color: var(--borde);
+    cursor: not-allowed;
+}
+
+.asientos-leyenda {
+    display: flex;
+    gap: 16px;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.asiento-muestra {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-right: 4px;
+    border: 1px solid var(--azul);
+    border-radius: 3px;
+    vertical-align: middle;
+}

@@ -1,0 +1,47 @@
+.pagina-dulceria {
+    min-height: 100vh;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.dulceria-header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 14px 24px;
+    background: #081222
+}
+
+.dulceria-logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 16px;
+    color: #fff
+}
+
+.dulceria-logo img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain
+}
+
+.dulceria-pasos {
+    display: flex;
+    gap: 8px;
+    font-size: 13px
+}
+
+.dulceria-pasos span {
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #ffffff22
+}
+
+.dulceria-pasos .activo {
+    background: #ed1248
+}

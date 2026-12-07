@@ -1,0 +1,56 @@
+.resumen-compra {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 24px;
+    padding: 14px 16px;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 -4px 12px rgba(10, 37, 64, 0.08);
+}
+
+.resumen-datos p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.resumen-datos p+p {
+    margin-top: 2px;
+}
+
+.resumen-vacio {
+    color: var(--texto-suave);
+}
+
+.resumen-total {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+}
+
+.resumen-total strong {
+    font-size: 18px;
+    color: var(--azul);
+}
+
+.resumen-boton {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 999px;
+    background: var(--rojo);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.resumen-boton:disabled {
+    background: var(--borde);
+    color: var(--texto-suave);
+    cursor: not-allowed;
+}

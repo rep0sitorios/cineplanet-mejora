@@ -1,0 +1,47 @@
+.confirmacion {
+    padding: 24px;
+    border-radius: 12px;
+    background: var(--gris);
+}
+
+.confirmacion h2 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    color: var(--azul);
+}
+
+.confirmacion-codigo {
+    margin: 0 0 16px;
+}
+
+.confirmacion-codigo strong {
+    font-size: 20px;
+    color: var(--rojo);
+}
+
+.confirmacion-detalle {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 8px 16px;
+    margin: 0 0 20px;
+}
+
+.confirmacion-detalle dt {
+    color: var(--texto-suave);
+}
+
+.confirmacion-detalle dd {
+    margin: 0;
+    font-weight: 700;
+}
+
+.confirmacion-boton {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 999px;
+    background: var(--azul);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}

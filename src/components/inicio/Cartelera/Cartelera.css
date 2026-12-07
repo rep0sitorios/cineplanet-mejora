@@ -1,0 +1,114 @@
+/* Cartelera */
+.cartelera {
+    width: 100%;
+    padding: 20px 16px;
+}
+
+.cartelera-cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.cartelera-cabecera h2 {
+    font-size: 26px;
+    color: white;
+}
+
+.cartelera-ver-todas {
+    border: 0;
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: transparent;
+    color: #7dd3fc;
+    font: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cartelera-ver-todas:hover {
+    color: #ff3159;
+}
+
+.cartelera-grid,
+.cartelera-modal-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.cartelera-modal-fondo {
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: rgba(4, 8, 16, 0.82);
+    backdrop-filter: blur(6px);
+}
+
+.cartelera-modal {
+    width: min(1120px, 100%);
+    max-height: min(88vh, 900px);
+    overflow-y: auto;
+    padding: 28px;
+    border: 1px solid #ffffff1c;
+    border-radius: 20px;
+    background: #101a2b;
+    box-shadow: 0 24px 80px #0009;
+}
+
+.cartelera-modal-cabecera {
+    position: sticky;
+    z-index: 2;
+    top: -28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin: -28px -28px 24px;
+    padding: 24px 28px 18px;
+    border-bottom: 1px solid #ffffff1a;
+    background: #101a2bf5;
+    backdrop-filter: blur(12px);
+}
+
+.cartelera-modal-etiqueta {
+    color: #7dd3fc;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.cartelera-modal-cabecera h2 {
+    margin: 5px 0;
+    font-size: clamp(22px, 4vw, 32px);
+}
+
+.cartelera-modal-cabecera p {
+    color: #a5b2c5;
+    font-size: 13px;
+}
+
+.cartelera-modal-cerrar {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1px solid #ffffff2e;
+    border-radius: 50%;
+    background: #ffffff0b;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.cartelera-modal-cerrar:hover {
+    background: #ed1248;
+}
+

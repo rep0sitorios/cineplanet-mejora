@@ -1,0 +1,60 @@
+.promocion-seccion {
+    width: 100%;
+    padding: 10px 16px;
+    box-sizing: border-box;
+}
+
+.promocion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 150px;
+    background-color: #cf093b;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.promocion-informacion {
+    flex: 1;
+    padding: 25px;
+}
+
+.promocion-etiqueta {
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.promocion-informacion h2 {
+    color: white;
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.promocion-informacion p {
+    color: white;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.promocion-precio {
+    background-color: #ed2353;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 20px 25px;
+    border-radius: 12px;
+    white-space: nowrap;
+    margin-right: 20px;
+}
+
+.promocion-imagen {
+    display: block;
+    width: 23%;
+    min-height: 150px;
+    align-self: stretch;
+    object-fit: cover;
+    object-position: center;
+}
+
