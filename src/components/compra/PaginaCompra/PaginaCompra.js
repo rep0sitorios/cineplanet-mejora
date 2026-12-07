@@ -61,6 +61,9 @@ function PaginaCompra({
     );
 
     const totalFinal = total + totalDulceria;
+    const productosDulceria = CATALOG
+        .flatMap((seccion) => seccion.items)
+        .filter((item) => (carrito[item.id] || 0) > 0);
 
     useEffect(() => {
         setFuncion(null);
@@ -180,20 +183,39 @@ function PaginaCompra({
                 )}
 
                 {paso === 4 && (
-                    <section>
+                    <>
                         <Catalogo
                             cart={carrito}
                             onQuantityChange={cambiarCantidadDulceria}
                         />
 
-                        <button type="button" onClick={() => setPaso(5)}>
-                            Pagar sin dulcería
-                        </button>
+                        <footer className="dulceria-acciones">
+                            <div className="dulceria-resumen">
+                                <strong>Tu dulcería</strong>
 
-                        <button type="button" onClick={() => setPaso(5)}>
-                            Continuar al pago
-                        </button>
-                    </section>
+                                <p>
+                                    {productosDulceria.length > 0
+                                        ? productosDulceria
+                                            .map((item) => `${carrito[item.id]} × ${item.n}`)
+                                            .join(" · ")
+                                        : "No agregaste productos"}
+                                </p>
+
+                                <span>Subtotal dulcería: S/ {totalDulceria.toFixed(2)}</span>
+                                <span>Total de la compra: S/ {totalFinal.toFixed(2)}</span>
+                            </div>
+
+                            <div className="dulceria-acciones-botones">
+                                <button
+                                    type="button"
+                                    className="dulceria-continuar"
+                                    onClick={() => setPaso(5)}
+                                >
+                                    Continuar al pago
+                                </button>
+                            </div>
+                        </footer>
+                    </>
                 )}
 
                 {paso === 5 && (
