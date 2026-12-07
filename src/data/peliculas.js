@@ -1,6 +1,3 @@
-// Selección consultada el 7 de diciembre de 2026.
-// Referencia de títulos y duración: https://cineya.lat/pe/cadena/cineplanet/
-// Las funciones del prototipo son de demostración, no disponibilidad en vivo.
 export const peliculas = [
     {
         id: 1,
